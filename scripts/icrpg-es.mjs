@@ -1,4 +1,4 @@
-﻿/**
+/**
  * icrpg-es: traducción al español para el sistema ICRPG (icrpgme).
  * El archivo de idioma se registra desde module.json (campo "languages").
  * Este script solo avisa si el módulo se activa en un mundo con otro sistema.

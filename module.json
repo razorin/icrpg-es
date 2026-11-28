@@ -1,4 +1,4 @@
-﻿{
+{
   "id": "icrpg-es",
   "title": "ICRPG (Español)",
   "description": "Traducción al español del sistema ICRPG (icrpgme) para Foundry VTT.",
@@ -9,7 +9,7 @@
   "download": "https://github.com/razorin/icrpg-es/releases/latest/download/icrpg-es.zip",
   "bugs": "https://github.com/razorin/icrpg-es/issues",
   "license": "LICENSE",
-  "compatibility": { "minimum": "13", "verified": "13" },
+  "compatibility": { "minimum": "13", "verified": "14" },
   "relationships": {
     "systems": [
       { "id": "icrpgme", "type": "system", "compatibility": { "minimum": "0.0.0" } }

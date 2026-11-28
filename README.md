@@ -1,4 +1,4 @@
-﻿# ICRPG (Español)
+# ICRPG (Español)
 
 Módulo de Foundry VTT (v13+) que añade la **traducción al español** del sistema [ICRPG](https://github.com/ClipplerBlood/icrpgme) (`icrpgme`), ya que el sistema no incluye español entre sus idiomas.
 

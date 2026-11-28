@@ -1,4 +1,4 @@
-﻿name: Release
+name: Release
 on:
   release:
     types: [published]
@@ -9,6 +9,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Validate manifest (no BOM, valid JSON)
+        run: |
+          if [ "$(head -c3 module.json | xxd -p)" = "efbbbf" ]; then echo "module.json has BOM"; exit 1; fi
+          python3 -m json.tool module.json > /dev/null
+          python3 -m json.tool lang/es.json > /dev/null
       - name: Set version from tag
         run: |
           VERSION="${GITHUB_REF_NAME#v}"
