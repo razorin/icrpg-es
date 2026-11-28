@@ -1,0 +1,250 @@
+{
+  "icrpgme": {
+    "ICRPGActorSheet": "Hoja de actor de ICRPG (v1)",
+    "ICRPGItemSheet": "Hoja de objeto de ICRPG (v1)",
+    "ICRPGSheetV2": "Hoja de ICRPG (v2)",
+    "ICRPGJournalEntry": "Hoja de diario de ICRPG"
+  },
+  "TYPES": {
+    "Actor": {
+      "character": "Personaje",
+      "monster": "Monstruo",
+      "obstacle": "Obstáculo",
+      "vehicle": "Vehículo",
+      "hardsuit": "Exotraje"
+    },
+    "Item": {
+      "loot": "Botín",
+      "ability": "Habilidad",
+      "power": "Poder",
+      "augment": "Aumento",
+      "spell": "Conjuro",
+      "part": "Pieza de exotraje",
+      "property": "Propiedad de exotraje"
+    },
+    "JournalEntryPage": {
+      "encounter": "Encuentro de ICRPG"
+    }
+  },
+  "ICRPG": {
+    "name": "Nombre",
+    "world": "Mundo",
+    "lifeform": "Forma de vida",
+    "type": "Tipo",
+    "story": "Historia",
+    "base": "Base",
+    "coins": "Monedas",
+    "loot": "Botín",
+    "attributes": "Características",
+    "efforts": "Esfuerzos",
+    "attributesShort": {
+      "strength": "FUE",
+      "dexterity": "DES",
+      "constitution": "CON",
+      "intelligence": "INT",
+      "wisdom": "SAB",
+      "charisma": "CAR",
+      "defense": "DEF",
+      "all": "CARACT."
+    },
+    "attributesLong": {
+      "strength": "Fuerza",
+      "dexterity": "Destreza",
+      "constitution": "Constitución",
+      "intelligence": "Inteligencia",
+      "wisdom": "Sabiduría",
+      "charisma": "Carisma",
+      "defense": "Defensa"
+    },
+    "effortsLong": {
+      "basic": "Básico",
+      "weapons": "Armas y herramientas",
+      "guns": "Armas de fuego",
+      "energy": "Magia y energía",
+      "ultimate": "Supremo",
+      "all": "Esfuerzo"
+    },
+    "monsterefforts": {
+      "basic": "ESFUERZO BÁSICO",
+      "weapons": "ESFUERZO DE ARMA",
+      "guns": "ESFUERZO DE ARMAS DE FUEGO",
+      "energy": "ESFUERZO DE MAGIA",
+      "ultimate": "ESFUERZO SUPREMO",
+      "all": "ESFUERZO"
+    },
+    "weight": {
+      "weight": "Espacios",
+      "item": "Espacios del objeto",
+      "carriedCapacity": "Capacidad de carga",
+      "equippedCapacity": "Capacidad de equipo"
+    },
+    "dying": "Muerte",
+    "dyingSubtitle": "1d4 rondas hasta morir",
+    "defenseSubtitle": "10+DEF = Tirada impacto enemigo",
+    "resource": "Recurso",
+    "newResourceName": "Nombre del nuevo recurso",
+    "herocoin": "Moneda del héroe",
+    "mastery": "Maestría",
+    "hp": "PG",
+    "sp": "PA",
+    "damage": "Daño",
+    "currentHP": "PG actuales",
+    "tabs": {
+      "character": "Personaje",
+      "lootAbilities": "Botín y habilidades",
+      "notes": "Notas",
+      "resources": "Recursos",
+      "item": "Objeto",
+      "bonuses": "Bonificadores",
+      "stats": "Características"
+    },
+    "abilities": "Habilidades",
+    "powers": "Poderes",
+    "augments": "Aumentos",
+    "spells": "Conjuros",
+    "carried": "Cargado",
+    "equipped": "Equipado",
+    "unequipped": "Sin equipar",
+    "roll": {
+      "roll": "Tirar",
+      "modifier": "Modificador",
+      "easy": "Fácil",
+      "hard": "Difícil"
+    },
+    "tooltips": {
+      "tools": "Herramientas de ICRPG",
+      "target": "Objetivo",
+      "timer": "Temporizador",
+      "indexCard": "Tarjeta de índice",
+      "shuffle": "Barajar",
+      "addObstacle": "Añadir obstáculo"
+    },
+    "timer": "Temporizador",
+    "easy": "Fácil",
+    "hard": "Difícil",
+    "initiative": "Iniciativa",
+    "lockUnlock": "Bloquear/Desbloquear hoja",
+    "locked": "Bloqueada",
+    "unlocked": "Desbloqueada",
+    "notifications": {
+      "lockedSheet": "Hoja bloqueada",
+      "unlockedSheet": "Hoja desbloqueada",
+      "selectOneCharacter": "Ningún token seleccionado",
+      "maxCarried": "¡Capacidad máxima de carga alcanzada!",
+      "maxEquipped": "¡Capacidad máxima de equipo alcanzada!",
+      "spellbookViewMode": {
+        "all": "Filtro: TODOS los objetos",
+        "items": "Filtro: solo BOTÍN",
+        "spells": "Filtro: solo CONJUROS"
+      }
+    },
+    "contextMenu": {
+      "openItem": "Abrir objeto"
+    },
+    "monsterSheet": {
+      "extraAction": "Acción adicional",
+      "extraHealth": "PG adicionales",
+      "allRolls": "Todas las tiradas",
+      "actionName": "Nombre de la acción",
+      "actionDescription": "Descripción de la acción",
+      "monsterDescription": "Descripción del monstruo"
+    },
+    "vehicleSheet": {
+      "vehicleDescription": "Descripción del vehículo",
+      "chunkName": "Nombre del módulo",
+      "chunkDescription": "Descripción del módulo",
+      "chunks": "Módulos",
+      "maneuvers": "Maniobras",
+      "maneuverName": "Nombre de la maniobra",
+      "maneuverDescription": "Descripción de la maniobra"
+    },
+    "settings": {
+      "defenseStartName": "Valor inicial de Defensa",
+      "defenseStartHint": "Valor inicial de la característica de Defensa para los personajes.",
+      "trackDamageName": "Registrar daño",
+      "trackDamageHint": "Registra el daño recibido (acumulativo) en lugar de los PG actuales (sustractivo) en la hoja de personaje.",
+      "showMonsterHPName": "Mostrar los PG de los monstruos a los jugadores",
+      "showMonsterHPHint": "Si está activado, todos los jugadores pueden ver los PG de los monstruos y PNJ en el rastreador de combate.",
+      "useTokenHeartsName": "Usar corazones en los tokens",
+      "useTokenHeartsHint": "Sustituye la barra de PG del token por corazones.",
+      "useBackgroundName": "Usar fondo",
+      "useBackgroundHint": "Si está activado, la ventana de Objetivo y Temporizador tendrá un fondo para mejorar la legibilidad en escenas oscuras.",
+      "hideSheetButtonName": "Ocultar botones de cabecera «Hoja»",
+      "hideSheetButtonHint": "Si está activado, oculta el botón para configurar qué hoja usar en las hojas de actor y objeto, reduciendo el desorden visual.",
+      "hideCombatMasteryName": "Ocultar recurso de Maestría",
+      "hideCombatMasteryHint": "Si está activado, oculta el recurso de Maestría en el rastreador de combate.",
+      "hideCombatSPName": "Ocultar recurso de PA",
+      "hideCombatSPHint": "Si está activado, oculta el recurso de PA (Puntos de Aturdimiento) en el rastreador de combate.",
+      "autoEquipName": "Equipar automáticamente",
+      "autoEquipHint": "Selecciona el estado inicial que tendrán los nuevos objetos de personaje.",
+      "autoEquipChoices": {
+        "none": "Desactivado",
+        "equipped": "Equipado",
+        "carried": "Cargado",
+        "both": "Equipado y cargado"
+      }
+    },
+    "other": "Otro",
+    "gamemaster": "Director de juego",
+    "players": "Jugadores",
+    "obstacles": "Obstáculos",
+    "vehicles": "Vehículos",
+    "spCost": "COSTE PA",
+    "mastered": "Dominado",
+    "spell": {
+      "duration": "Duración",
+      "target": "Objetivo",
+      "type": "Tipo",
+      "level": "Nivel",
+      "flavorText": "Otras notas"
+    },
+    "tokenFloatingText": {
+      "herocoinAdd": "Moneda del héroe añadida",
+      "herocoinUse": "¡¡Moneda del héroe usada!!",
+      "dying": "{x} rondas hasta morir",
+      "mastery": "{x}/20 Maestría",
+      "sp": "{value}/{max} PA",
+      "resource": "{value}/{max} {name}",
+      "itemEquip": "Equipado \n {name}",
+      "itemUnequip": "Sin equipar \n {name}",
+      "itemCarry": "Cargado \n {name}",
+      "itemUncarry": "Soltado \n {name}",
+      "itemCreate": "Añadido \n {name}",
+      "itemDelete": "Eliminado \n {name}",
+      "powerMastery": "{name} \n {mastery}/4 Maestría"
+    },
+    "hardSuit": {
+      "nickname": "Apodo del traje",
+      "pilot": "Piloto",
+      "quality": "Calidad",
+      "power": "Energía",
+      "properties": "Propiedades",
+      "core": "Núcleo",
+      "leftArm": "Brazo izquierdo",
+      "rightArm": "Brazo derecho",
+      "legs": "Piernas",
+      "partType": "Tipo de pieza",
+      "suit": "Traje",
+      "maxHits": "Impactos máx.",
+      "hardSuits": "Exotrajes"
+    },
+    "journal": {
+      "dew": "Practica el P.E.A.",
+      "danger": "Peligro",
+      "energy": "Energía",
+      "wonder": "Asombro",
+      "ttt": "Las tres T",
+      "timers": "Temporizadores",
+      "threats": "Trabas",
+      "treats": "Tesoros",
+      "ddd": "Ajusta el desafío: las tres D",
+      "damage": "Daño",
+      "disruption": "Disrupción",
+      "duration": "Duración",
+      "encounter": "Encuentro",
+      "encounterType": "Tipo de encuentro",
+      "encounterTarget": "Objetivo",
+      "roomDesign": "Diseño de habitaciones"
+    }
+  }
+}
